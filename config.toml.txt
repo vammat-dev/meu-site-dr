@@ -1,0 +1,11 @@
+[theme]
+# Cor primária (Vermelho Bombeiro / Engenharia)
+primaryColor="#D92B2B"
+# Fundo principal
+backgroundColor="#FFFFFF"
+# Fundo de elementos secundários
+secondaryBackgroundColor="#F0F2F6"
+# Cor do texto
+textColor="#0F111A"
+# Fonte super moderna
+font="sans serif"

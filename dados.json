@@ -1,0 +1,13 @@
+{
+  "nome_empresa": "DR Engenharia",
+  "slogan": "Soluções Especializadas em Hidráulica e Prevenção contra Incêndio",
+  "sobre": "Somos uma empresa dedicada a entregar segurança e eficiência através de projetos de engenharia de alta qualidade técnica. Atuamos com rigor para garantir a integridade do seu patrimônio.",
+  "servicos": [
+    "Projetos Hidráulicos",
+    "Prevenção contra Incêndio",
+    "Laudos Técnicos e Aprovações"
+  ],
+  "endereco": "Rua Benjamin Constant, 1154, Ponta Grossa, Paraná, 84010-380",
+  "telefone": "(42) 99921-1559",
+  "email": "contato@drengenharia.net"
+}
